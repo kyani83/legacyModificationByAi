@@ -1,0 +1,114 @@
+{
+ "feature": "k6_search",
+ "source": "legacy-start(64a1021, 2022-04-11) + .venv — Python 3.10.22, Wagtail 2.16.3, Django 4.0.10",
+ "bugs": [
+  "`circus`로 검색하면 'Bread and Circuses'가 나오지 않고 'No results found'다. `circuses`로만 나온다(어간 처리 없음). keep.md의 설명과 다르다. 실제 DB의 복사본에서도 같았다",
+  "결과 라벨이 'Blog post:' · 'Location:'은 콜론이 있고 빵만 'Bread'로 콜론이 없다 — templates/search/search_results.html:21-25"
+ ],
+ "notes": [
+  "결과 순서는 관련도가 아니라 페이지 트리 순서다(빵 → 블로그).",
+  "?page=2는 결과가 6개뿐이라 마지막 쪽(=1쪽)이 다시 나온다."
+ ],
+ "value": {
+  "circus": {
+   "status": 200,
+   "results": [],
+   "page_text": "Search results No results found"
+  },
+  "circuses": {
+   "status": 200,
+   "results": [
+    {
+     "text": "Blog post: Bread and Circuses",
+     "links": [
+      "/blog/bread-circuses/"
+     ]
+    }
+   ],
+   "page_text": "Search results You searched for “circuses” Blog post: Bread and Circuses"
+  },
+  "Anadama": {
+   "status": 200,
+   "results": [
+    {
+     "text": "Bread Anadama",
+     "links": [
+      "/breads/anadama-bread/"
+     ]
+    }
+   ],
+   "page_text": "Search results You searched for “Anadama” Bread Anadama"
+  },
+  "Reykjavik": {
+   "status": 200,
+   "results": [
+    {
+     "text": "Location: Reykjavik",
+     "links": [
+      "/locations/reykjavik/"
+     ]
+    }
+   ],
+   "page_text": "Search results You searched for “Reykjavik” Location: Reykjavik"
+  },
+  "bread": {
+   "status": 200,
+   "results": [
+    {
+     "text": "Bread Black bread",
+     "links": [
+      "/breads/black-bread/"
+     ]
+    },
+    {
+     "text": "Blog post: Bread and Circuses",
+     "links": [
+      "/blog/bread-circuses/"
+     ]
+    },
+    {
+     "text": "Blog post: The Great Icelandic Baking Show",
+     "links": [
+      "/blog/icelandic-baking/"
+     ]
+    },
+    {
+     "text": "Blog post: The Joy of (Baking) Soda",
+     "links": [
+      "/blog/joy-baking-soda/"
+     ]
+    },
+    {
+     "text": "Blog post: The Greatest Thing Since Sliced Bread",
+     "links": [
+      "/blog/sliced-bread/"
+     ]
+    }
+   ],
+   "page_text": "Search results You searched for “bread” Bread Black bread Blog post: Bread and Circuses Blog post: The Great Icelandic Baking Show Blog post: The Joy of (Baking) Soda Blog post: The Greatest Thing Since Sliced Bread"
+  },
+  "zzzzqq": {
+   "status": 200,
+   "results": [],
+   "page_text": "Search results No results found"
+  },
+  "(빈 검색어)": {
+   "status": 200,
+   "results": [],
+   "page_text": "Search results You didn’t search for anything!"
+  },
+  "bread (2쪽)": {
+   "status": 200,
+   "results": [
+    "Bread Black bread",
+    "Blog post: Bread and Circuses",
+    "Blog post: The Great Icelandic Baking Show",
+    "Blog post: The Joy of (Baking) Soda",
+    "Blog post: The Greatest Thing Since Sliced Bread"
+   ]
+  }
+ },
+ "upgrade_changes": [
+  "Wagtail 버전 업데이트(2.16.3 → 8.1)로 `bread` 검색에서 Bagel이 빠진다. 2.16.3은 종류를 가리지 않고 번호만 견줘 이미지 39번 `Rye Bread`가 페이지 39번(Bagel)을 끌어왔고, 8.1은 종류를 먼저 거른다. 판단: notes/decisions.md"
+ ]
+}

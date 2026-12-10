@@ -1,0 +1,78 @@
+{
+ "feature": "k4_breads",
+ "source": "legacy-start(64a1021, 2022-04-11) + .venv — Python 3.10.22, Wagtail 2.16.3, Django 4.0.10",
+ "bugs": [
+  "빵이 한 쪽(11개 ≤ 12개)뿐인데 이전 · 다음 단추가 보인다. 쪽 수가 아니라 빵 개수(`paginator.count`)로 비교한다 — templates/breads/breads_index_page.html:41"
+ ],
+ "notes": [
+  "목록은 먼저 공개된 순서의 반대(`-first_published_at`)라서 Bolani부터 Anadama까지 거꾸로 보인다 — breads/models.py:182-184"
+ ],
+ "value": {
+  "heading": "Breads",
+  "breads": [
+   {
+    "title": "Bolani",
+    "href": "/breads/bolani/",
+    "text": "Bolani Origin Afghanistan Type Flatbread"
+   },
+   {
+    "title": "Black bread",
+    "href": "/breads/black-bread/",
+    "text": "Black bread Origin Scandinavia Type Rye bread"
+   },
+   {
+    "title": "Bhakri",
+    "href": "/breads/bhakri/",
+    "text": "Bhakri Origin India Pakistan Type Unleavened Flatbread"
+   },
+   {
+    "title": "Bazin",
+    "href": "/breads/bazin/",
+    "text": "Bazin Origin Libya Type Unleavened bread"
+   },
+   {
+    "title": "Bammy",
+    "href": "/breads/bammy/",
+    "text": "Bammy Origin Jamaica Type Flatbread"
+   },
+   {
+    "title": "Baguette",
+    "href": "/breads/baguette-french-stick-french-bread/",
+    "text": "Baguette Origin France Type Yeast bread"
+   },
+   {
+    "title": "Bagel",
+    "href": "/breads/bagel/",
+    "text": "Bagel Origin Polish/Ashkenazi Jewish Type Yeast bread"
+   },
+   {
+    "title": "Arepa",
+    "href": "/breads/arepa/",
+    "text": "Arepa Origin South America (Northern) Type Cornbread"
+   },
+   {
+    "title": "Appam",
+    "href": "/breads/appam-hoppers/",
+    "text": "Appam Origin India (Kerala) Sri Lanka Type Varies widely"
+   },
+   {
+    "title": "Anpan",
+    "href": "/breads/anpan/",
+    "text": "Anpan Origin Japan Type Sweet bun"
+   },
+   {
+    "title": "Anadama",
+    "href": "/breads/anadama-bread/",
+    "text": "Anadama Origin United States (New England) Type Yeast bread"
+   }
+  ],
+  "pagination": {
+   "text": "previous 1 (current) next",
+   "links": []
+  },
+  "details": {
+   "Anpan": "Anpan Anpan was first made in 1875, during the Meiji period, by a man called Yasubei Kimura, a samurai who lost his job with the rise of the conscript Imperial Army and the dissolution of the samurai as a social class. Origin Japan Type Sweet bun",
+   "Anadama": "Anadama It is not readily agreed exactly when or where the bread originated, except it existed before 1850 in Rockport, Massachusetts. It is thought to have come from the local fishing community, but it may have come through the Finnish community of local stonecutters. Origin United States (New England) Type Yeast bread"
+  }
+ }
+}

@@ -1,0 +1,116 @@
+{
+ "feature": "k1_menu",
+ "source": "legacy-start(64a1021, 2022-04-11) + .venv — Python 3.10.22, Wagtail 2.16.3, Django 4.0.10",
+ "bugs": [],
+ "notes": [
+  "메뉴 순서는 Breads · Locations · Blog · Gallery · Contact Us · About이다(keep.md의 나열과 다르다). 하위 메뉴는 없다."
+ ],
+ "value": {
+  "logo": [
+   [
+    "The Wagtail Bakery",
+    "/"
+   ]
+  ],
+  "home_menu": {
+   "toggle": {
+    "label": "Mobile menu",
+    "opens_menu": true
+   },
+   "items": [
+    [
+     "Breads",
+     "/breads/",
+     0
+    ],
+    [
+     "Locations",
+     "/locations/",
+     0
+    ],
+    [
+     "Blog",
+     "/blog/",
+     0
+    ],
+    [
+     "Gallery",
+     "/gallery/",
+     0
+    ],
+    [
+     "Contact Us",
+     "/contact-us/",
+     0
+    ],
+    [
+     "About",
+     "/about/",
+     0
+    ]
+   ]
+  },
+  "visits": [
+   {
+    "link": [
+     "Breads",
+     "/breads/",
+     0
+    ],
+    "status": 200,
+    "heading": "Breads",
+    "menu_same_as_home": true
+   },
+   {
+    "link": [
+     "Locations",
+     "/locations/",
+     0
+    ],
+    "status": 200,
+    "heading": "Locations",
+    "menu_same_as_home": true
+   },
+   {
+    "link": [
+     "Blog",
+     "/blog/",
+     0
+    ],
+    "status": 200,
+    "heading": "Blog",
+    "menu_same_as_home": true
+   },
+   {
+    "link": [
+     "Gallery",
+     "/gallery/",
+     0
+    ],
+    "status": 200,
+    "heading": "Gallery",
+    "menu_same_as_home": true
+   },
+   {
+    "link": [
+     "Contact Us",
+     "/contact-us/",
+     0
+    ],
+    "status": 200,
+    "heading": "Contact Us",
+    "menu_same_as_home": true
+   },
+   {
+    "link": [
+     "About",
+     "/about/",
+     0
+    ],
+    "status": 200,
+    "heading": "About",
+    "menu_same_as_home": true
+   }
+  ]
+ }
+}
